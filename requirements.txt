@@ -1,0 +1,17 @@
+# AuraAlert Backend API Requirements
+
+# Django
+Django>=5.2
+django-cors-headers>=4.3.0
+
+# ML/Data Processing
+numpy>=1.24.0
+scipy>=1.11.0
+tensorflow>=2.15.0
+
+# Server
+gunicorn>=21.2.0
+uvicorn>=0.25.0
+
+# Utilities
+python-dotenv>=1.0.0
